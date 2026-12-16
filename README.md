@@ -22,7 +22,7 @@
 | :--- | :--- |
 | **Core Focus** | SaaS platforms, business applications, e-commerce systems, mobile apps, and API integrations |
 | **Backend** | PHP, Laravel, REST APIs, authentication, multi-tenant workflows, and scheduled jobs |
-| **Frontend** | Laravel Blade, HTML5, CSS3, JavaScript, jQuery, AJAX, Bootstrap, Vue.js & React.js |
+| **Frontend** | Laravel Blade, HTML5, CSS3, JavaScript, Alpine.js, jQuery, AJAX, Bootstrap, Vue.js & React.js |
 | **Mobile** | Flutter and Dart for cross-platform Android/mobile applications |
 | **Data** | MySQL, relational data modelling, migrations, and query-driven business logic |
 
@@ -64,7 +64,7 @@ I am a **Full Stack Developer** with **3+ years of experience** building **SaaS 
 | Category | Technologies & Capabilities |
 | :--- | :--- |
 | **Backend Development** | PHP, Laravel, REST API development, Laravel Sanctum, middleware, validation, scheduled jobs |
-| **Frontend Development** | HTML5, CSS3, JavaScript, jQuery, AJAX, Bootstrap, Laravel Blade, Vue.js, React.js |
+| **Frontend Development** | HTML5, CSS3, JavaScript, Alpine.js, jQuery, AJAX, Bootstrap, Laravel Blade, Vue.js, React.js |
 | **Mobile Development** | Flutter, Dart, app navigation, API integration, Firebase Cloud Messaging |
 | **Database** | MySQL, migrations, relationships, query-driven business logic |
 | **Integrations** | Firebase, FCM / Push Notifications, Razorpay, Stripe, PayPal, email & WhatsApp/messaging workflows |
@@ -75,18 +75,24 @@ I am a **Full Stack Developer** with **3+ years of experience** building **SaaS 
 
 ## 🌟 Featured Project Case Studies
 
-### 1. Eehsaas — Multi-Vertical Business Management SaaS (`Current Project` • `Laravel`)
-Contributing to the development of a multi-vertical business management SaaS platform supporting **Restaurant Management, Salon, Chartered Accountants (CA), Retail, Pharmacy, Contractors, PG/Hostel, and Gym & Fitness**. The platform unifies POS and billing, bookings, client and customer management, inventory, projects and workforce, payments, GST-related records, and operational reporting.
+### 1. Eehsaas — Business OS for India (`Current Project` • `Laravel` • `Alpine.js`)
+🔗 **Live Preview:** [https://eehsaas.testaccount.boats](https://eehsaas.testaccount.boats/)
 
-- **Stack:** `Multi-Vertical SaaS` · `Laravel` · `PHP` · `MySQL` · `Blade` · `Vue.js` · `Business Workflow Modules`
+Contributing to the development of a multi-vertical business management SaaS platform supporting **Restaurants, PGs, Contractors, Retail Shops, Gyms & Fitness Studios, Salons, Chartered Accountants (CA), and Pharmacies**. Unifies POS & KOT, Udhaar credit collection, batch/FEFO pharmacy stock, GSTR-1 & GSTR-3B registers, bookings, workforce, payments, and operational reporting.
+
+<p align="center">
+  <img src="./images/eehsaas-hero.png" alt="Eehsaas Business Management SaaS Preview" width="760" />
+</p>
+
+- **Stack:** `Multi-Vertical SaaS` · `Laravel` · `PHP` · `MySQL` · `Alpine.js` · `Blade` · `Vite` · `Vue.js`
 - **Demonstrates:** Complex business rules, multi-tenant architecture, role & permission separation, and modular enterprise workflows.
 
 <details>
 <summary>View Scope & Contributions</summary>
 
-- Worked across verticals including restaurant, salon, CA, retail, pharmacy, contractor, PG/Hostel, gym & fitness, and accounting-related operations.
+- Worked across 8 verticals: Restaurants (POS, KOT, deliveries, drivers, reservations, catering), PGs, Contractors, Retail (barcode POS & Udhaar), Gyms, Salons, Chartered Accountants (scoped client workspaces & 8 GST reports), and Pharmacies (batch expiry & FEFO dispensing).
 - Contributed to tenant-side and super-admin functionality, role & permission behaviour, and access-control requirements.
-- Handled module-level workflows (POS, billing, bookings, inventory, invoices, work orders, GST records, support workflows), CRUD operations, validation, and database fixes.
+- Handled module-level workflows, CRUD operations, validation, GSTR-1/GSTR-3B reporting, and database fixes.
 
 </details>
 
