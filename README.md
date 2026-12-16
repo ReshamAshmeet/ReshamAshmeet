@@ -101,18 +101,22 @@ Contributing to the development of a multi-vertical business management SaaS pla
 ### 2. GymBilling — Gym Management SaaS (`Laravel` • `Flutter`)
 🔗 **Live Project:** [https://gymbilling.in](https://gymbilling.in)
 
-A gym management and billing SaaS platform helping gym operators manage members, plans, billing, attendance, and member communications through web and mobile experiences.
+A gym management and billing SaaS platform helping gym operators manage members, multi-duration plans, automated billing & invoices, QR attendance tracking, expenses, staff roles, and member communications across web and mobile experiences.
 
-- **Stack:** `Laravel` · `PHP` · `MySQL` · `Blade` · `Flutter` · `Dart` · `REST APIs` · `Razorpay` · `Firebase`
+| Platform & Member App | Core SaaS Modules | Subscription Plans & Billing |
+| :---: | :---: | :---: |
+| <img src="./images/gymbilling-hero.png" alt="GymBilling platform hero and member QR app preview" width="260" /> | <img src="./images/gymbilling-features.png" alt="GymBilling core modules: member management, billing, and plans" width="260" /> | <img src="./images/gymbilling-pricing.png" alt="GymBilling subscription plans and pricing" width="260" /> |
+
+- **Stack:** `Laravel` · `PHP` · `MySQL` · `Bootstrap 5` · `Flutter` · `Dart` · `REST APIs` · `Razorpay` · `Firebase`
 - **Demonstrates:** End-to-end SaaS product development across web, mobile, payments, and operational business logic.
 
 <details>
 <summary>View Scope & Contributions</summary>
 
-- Laravel-based web application, admin dashboard, and backend workflows for gym operations.
-- Member management, membership plans, renewals, billing, and attendance tracking modules.
+- Laravel-based web application, admin dashboard, Google OAuth authentication, and backend workflows for gym operations.
+- Member management, flexible membership plans, renewals, billing & UPI/cash invoicing, expense tracking, staff permissions, and QR attendance modules.
 - Payment integration workflows, including Razorpay functionality.
-- Email, push notification, and WhatsApp reminder capabilities.
+- WhatsApp, email, push notification, and SMS reminder capabilities.
 - Flutter mobile app features connected to backend APIs.
 
 </details>
