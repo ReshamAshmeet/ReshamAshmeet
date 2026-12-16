@@ -1,141 +1,206 @@
+<div align="center">
+
 # Hi, I'm Resham Singh 👋
 
-## Full-Stack Developer | Laravel, Flutter, Vue.js & React.js
+### Full Stack Developer — Laravel & PHP • Flutter & Dart • MySQL • REST APIs
 
-I’m a **Full-Stack Developer** with **3+ years of experience** building **SaaS applications**, **eCommerce websites**, **admin dashboards**, **REST APIs**, and **mobile applications**.
+**3+ Years Experience** | **Ubxty – Unboxing Technology** | **M.Tech CSE (Pursuing)** | **Punjab, India**
 
-I work with **Laravel, PHP, Flutter, Vue.js, React.js, JavaScript, and MySQL** to build practical, scalable, and business-focused web and mobile solutions.
+[![GitHub](https://img.shields.io/badge/GitHub-ReshamAshmeet-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ReshamAshmeet)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Resham_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/resham-singh-3872bb189)
+[![Upwork](https://img.shields.io/badge/Upwork-Freelancer-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~015ef2ad1f20d28768)
+[![Email](https://img.shields.io/badge/Email-reshams204%40gmail.com-1F8A70?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reshams204@gmail.com)
 
----
-
-## 🚀 What I Do
-
-- Build **Laravel web applications** and **custom business software**
-- Develop **SaaS platforms** with admin panels, subscriptions, and business workflows
-- Create **eCommerce websites** with product, order, and customer management flows
-- Develop **Flutter mobile apps** for Android
-- Build responsive frontend interfaces using **Vue.js** and **React.js**
-- Create **admin dashboards**, **billing systems**, and **management panels**
-- Build and integrate **REST APIs**
-- Improve **responsive UI/UX** for web applications and dashboards
+</div>
 
 ---
 
-## 🛠 Tech Stack
+## Profile at a Glance
 
-### Backend
-- Laravel
-- PHP
-- MySQL
-- REST API Development
-
-### Frontend
-- Vue.js
-- React.js
-- JavaScript
-- Blade
-- Bootstrap
-- Responsive UI Development
-
-### Mobile
-- Flutter
-- Dart
-
-### Tools & Workflow
-- Git & GitHub
-- Composer
-- Firebase
-- Postman
-- VS Code
-- GitHub Copilot
-- Cursor AI
-- Kiro AI
-- AI-assisted development workflows
+| Area | Focus |
+| :--- | :--- |
+| **Core Focus** | SaaS platforms, business applications, e-commerce systems, mobile apps, and API integrations |
+| **Backend** | PHP, Laravel, REST APIs, authentication, multi-tenant workflows, and scheduled jobs |
+| **Frontend** | Laravel Blade, HTML5, CSS3, JavaScript, jQuery, AJAX, Bootstrap, Vue.js & React.js |
+| **Mobile** | Flutter and Dart for cross-platform Android/mobile applications |
+| **Data** | MySQL, relational data modelling, migrations, and query-driven business logic |
 
 ---
 
-## 🌟 Experience Areas
+## About & Technical Profile
 
-### SaaS Applications
-- Subscription and billing workflows
-- Admin dashboards and user panels
-- Membership and plan management
-- Notifications and automation systems
-- Business management tools
+I am a **Full Stack Developer** with **3+ years of experience** building **SaaS applications**, **e-commerce websites**, **admin dashboards**, **REST APIs**, and **Flutter mobile applications**. Currently working at **Ubxty – Unboxing Technology**, I contribute across both backend and frontend layers with a focus on practical business requirements, maintainable application structure, third-party integrations, and reliable end-to-end workflows.
 
-### eCommerce Development
-- Product and category management
-- Cart and checkout flows
-- Order and customer management
-- Admin inventory / billing workflows
-- Responsive storefront and backend panels
+### How I Approach Development
+
+1. **Understand the business workflow** before implementing the feature.
+2. **Design database tables, relationships, and validation** around real use cases.
+3. **Build APIs and connect web or mobile interfaces** to backend services.
+4. **Handle edge cases**, permissions, payment states, and scheduled processes.
+5. **Test complete user journeys** and refine usability across devices.
 
 ---
 
-## 🌟 Featured Project
+## 🛠 Technical Skills
 
-# GymBilling – Gym Management SaaS
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+  <img src="https://img.shields.io/badge/PayPal-00457C?style=flat-square&logo=paypal&logoColor=white" alt="PayPal" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
 
-**GymBilling** is a business SaaS platform designed for gym owners to manage daily operations efficiently.
-
-### Key Features
-- Member Management
-- Membership & Plan Management
-- Billing & Payment Tracking
-- Attendance Tracking
-- Admin Dashboard
-- Notification Workflows
-- Business management automation
-
-### Tech Used
-- Laravel
-- PHP
-- MySQL
-- Blade
-- Flutter
-
-### Live Project
-🔗 https://gymbilling.in
-
----
-
-## 💼 Freelance Services
-
-I’m available for freelance work related to:
-
-- Laravel Web Development
-- Vue.js / React.js Frontend Development
-- Flutter App Development
-- SaaS Application Development
-- eCommerce Website Development
-- Admin Panel / Dashboard Development
-- Billing / CRM / Management Systems
-- API Development & Integration
-- Existing project improvement, bug fixing, and UI optimization
+| Category | Technologies & Capabilities |
+| :--- | :--- |
+| **Backend Development** | PHP, Laravel, REST API development, Laravel Sanctum, middleware, validation, scheduled jobs |
+| **Frontend Development** | HTML5, CSS3, JavaScript, jQuery, AJAX, Bootstrap, Laravel Blade, Vue.js, React.js |
+| **Mobile Development** | Flutter, Dart, app navigation, API integration, Firebase Cloud Messaging |
+| **Database** | MySQL, migrations, relationships, query-driven business logic |
+| **Integrations** | Firebase, FCM / Push Notifications, Razorpay, Stripe, PayPal, email & WhatsApp/messaging workflows |
+| **Developer Tools** | Git, GitHub, VS Code, Android Studio, Composer, npm, Postman |
+| **AI-Assisted Dev Tools** | Claude, Kiro IDE, Google Antigravity IDE, GitHub Copilot, Cursor AI *(coding support, debugging, refactoring & workflow improvement)* |
 
 ---
 
-## 📌 Current Focus
+## 🌟 Featured Project Case Studies
 
-- SaaS platforms and business automation systems
-- eCommerce and management applications
-- Laravel backend architecture and scalable APIs
-- Vue.js / React.js frontend interfaces
-- Flutter mobile app development
-- Responsive admin dashboards and user panels
+### 1. Eehsaas — Multi-Vertical Business Management SaaS (`Current Project` • `Laravel`)
+Contributing to the development of a multi-vertical business management SaaS platform supporting **Restaurant Management, Salon, Chartered Accountants (CA), Retail, Pharmacy, Contractors, PG/Hostel, and Gym & Fitness**. The platform unifies POS and billing, bookings, client and customer management, inventory, projects and workforce, payments, GST-related records, and operational reporting.
+
+- **Stack:** `Multi-Vertical SaaS` · `Laravel` · `PHP` · `MySQL` · `Blade` · `Vue.js` · `Business Workflow Modules`
+- **Demonstrates:** Complex business rules, multi-tenant architecture, role & permission separation, and modular enterprise workflows.
+
+<details>
+<summary>View Scope & Contributions</summary>
+
+- Worked across verticals including restaurant, salon, CA, retail, pharmacy, contractor, PG/Hostel, gym & fitness, and accounting-related operations.
+- Contributed to tenant-side and super-admin functionality, role & permission behaviour, and access-control requirements.
+- Handled module-level workflows (POS, billing, bookings, inventory, invoices, work orders, GST records, support workflows), CRUD operations, validation, and database fixes.
+
+</details>
+
+---
+
+### 2. GymBilling — Gym Management SaaS (`Laravel` • `Flutter`)
+🔗 **Live Project:** [https://gymbilling.in](https://gymbilling.in)
+
+A gym management and billing SaaS platform helping gym operators manage members, plans, billing, attendance, and member communications through web and mobile experiences.
+
+- **Stack:** `Laravel` · `PHP` · `MySQL` · `Blade` · `Flutter` · `Dart` · `REST APIs` · `Razorpay` · `Firebase`
+- **Demonstrates:** End-to-end SaaS product development across web, mobile, payments, and operational business logic.
+
+<details>
+<summary>View Scope & Contributions</summary>
+
+- Laravel-based web application, admin dashboard, and backend workflows for gym operations.
+- Member management, membership plans, renewals, billing, and attendance tracking modules.
+- Payment integration workflows, including Razorpay functionality.
+- Email, push notification, and WhatsApp reminder capabilities.
+- Flutter mobile app features connected to backend APIs.
+
+</details>
+
+---
+
+### 3. UBStore — E-Commerce Web & Mobile App (`Laravel` • `Flutter`)
+An e-commerce platform featuring a Laravel-based web application and backend alongside a Flutter mobile app, supporting product/category management, cart and checkout flows, and order management.
+
+- **Stack:** `Laravel` · `PHP` · `Flutter` · `Dart` · `MySQL` · `REST APIs`
+- **Demonstrates:** Cross-platform e-commerce development unifying web storefront/admin operations with a Flutter mobile application.
+
+---
+
+### 4. Rubrisense — Homeopathy / Wellness Application (`Laravel`)
+A Laravel-based project in the homeopathy and wellness domain, with attention to tenant-scoped application data and business workflows.
+
+- **Stack:** `Laravel` · `PHP` · `MySQL` · `Tenant Scoping`
+- **Demonstrates:** Domain-focused application development and tenant data isolation.
+
+<details>
+<summary>View Scope & Contributions</summary>
+
+- Worked with Laravel backend structure and tenant-scoping requirements.
+- Considered data separation, tenant-aware record access, domain-specific business modules, and maintenance.
+
+</details>
+
+---
+
+### 5. Skin & Wellness CMS (`Content Management System` • `Laravel`)
+A CMS-oriented project for skin and wellness services, focused on managing structured website content and administrative workflows.
+
+- **Stack:** `Laravel` · `PHP` · `MySQL` · `Blade / Admin Workflows`
+- **Demonstrates:** Content-driven web architecture and admin-side management features.
+
+---
+
+### 6. Local Expert — Local Services Marketplace (`Concept / In-Planning` • `Flutter`)
+A mobile application concept intended to connect customers with local service experts or technicians. *(Status: Concept & Architecture Planning)*
+
+- **Stack:** `Flutter` · `Dart` · `API-Oriented App Architecture`
+- **Demonstrates:** Product thinking, mobile app user-journey planning, and translating a service marketplace idea into screen flows and backend entities.
+
+<details>
+<summary>View Scope & Contributions</summary>
+
+- Planned customer and technician user journeys and defined an expert discovery and service-booking flow.
+- Worked on Flutter application structure, screen-level planning, and backend entity / database requirements.
+
+</details>
+
+---
+
+## 💼 Professional Experience & Freelance Services
+
+### Full Stack Developer — **Ubxty – Unboxing Technology** *(3+ Years)*
+- Develop and maintain web application features using **Laravel** and **PHP**.
+- Build and integrate **REST APIs** to connect web backends with **Flutter** mobile applications.
+- Contribute to both backend and frontend implementation, from business logic and database operations to user-facing screens.
+- Design and maintain **MySQL** tables, migrations, queries, and application data workflows.
+- Integrate third-party services, payment gateways (**Razorpay, Stripe, PayPal**), and notification functionality (**Firebase / FCM**).
+- Investigate bugs, resolve application issues, and improve existing features.
+
+### Available for Freelance Work
+- Laravel web development, SaaS platforms, multi-tenant systems & admin dashboards
+- eCommerce website & mobile app development (Laravel + Flutter)
+- Vue.js / React.js frontend interfaces & responsive UI optimization
+- Billing / CRM / management systems, REST API development & third-party integrations
+
+---
+
+## 🎓 Education & Technical Training
+
+- **M.Tech (Computer Science & Engineering)** — I.K. Gujral Punjab Technical University *(Pursuing – Final Year)*
+- **B.Tech** — Adesh Institute of Engineering & Technology, I.K. Gujral Punjab Technical University *(2016)*
+- **Diploma** — Government Polytechnic College, G.T.B. Garh, Moga *(Punjab Technical University, 2013)*
+
+<details>
+<summary>Technical Training & Languages</summary>
+
+- **C and C++** — 4-month training, HS Institute of Technology, Faridkot
+- **Java SE6** — 6-week (72-hour) training, Reaston IT Services Limited, Chandigarh
+- **Java** — 4-month training, Naresh IT, Hyderabad
+- **SQL Training** — Naresh IT, Hyderabad
+- **Languages:** Punjabi • Hindi • English
+
+</details>
 
 ---
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/ReshamAshmeet
-- LinkedIn: www.linkedin.com/in/resham-singh-3872bb189
-- Upwork: https://www.upwork.com/freelancers/~015ef2ad1f20d28768
-- Email: reshams204@gmail.com
----
-
-## ⚡ About Me
-
-I enjoy building real-world software that solves business problems — especially **SaaS platforms**, **eCommerce systems**, **billing solutions**, **admin dashboards**, **automation tools**, and **mobile apps**.
-
-If you need help with a **Laravel**, **Vue.js**, **React.js**, **Flutter**, **SaaS**, or **eCommerce** project, feel free to connect.
+- **GitHub:** [github.com/ReshamAshmeet](https://github.com/ReshamAshmeet)
+- **LinkedIn:** [linkedin.com/in/resham-singh-3872bb189](https://www.linkedin.com/in/resham-singh-3872bb189)
+- **Upwork:** [upwork.com/freelancers/~015ef2ad1f20d28768](https://www.upwork.com/freelancers/~015ef2ad1f20d28768)
+- **Email:** [reshams204@gmail.com](mailto:reshams204@gmail.com)
+- **Location:** Punjab, India
