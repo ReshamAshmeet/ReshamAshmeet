@@ -80,9 +80,9 @@ I am a **Full Stack Developer** with **3+ years of experience** building **SaaS 
 
 Contributing to the development of a multi-vertical business management SaaS platform supporting **Restaurants, PGs, Contractors, Retail Shops, Gyms & Fitness Studios, Salons, Chartered Accountants (CA), and Pharmacies**. Unifies POS & KOT, Udhaar credit collection, batch/FEFO pharmacy stock, GSTR-1 & GSTR-3B registers, bookings, workforce, payments, and operational reporting.
 
-<p align="center">
-  <img src="./images/eehsaas-hero.png" alt="Eehsaas Business Management SaaS Preview" width="760" />
-</p>
+| Platform & Dashboard Overview | Restaurants & POS Workflow | CA Practice & GST Portal |
+| :---: | :---: | :---: |
+| <img src="./images/eehsaas-hero.png" alt="Eehsaas platform overview and restaurant dashboard" width="260" /> | <img src="./images/eehsaas-restaurant.png" alt="Eehsaas Restaurants vertical and POS interface" width="260" /> | <img src="./images/eehsaas-ca.png" alt="Eehsaas Chartered Accountants and GST portal" width="260" /> |
 
 - **Stack:** `Multi-Vertical SaaS` · `Laravel` · `PHP` · `MySQL` · `Alpine.js` · `Blade` · `Vite` · `Vue.js`
 - **Demonstrates:** Complex business rules, multi-tenant architecture, role & permission separation, and modular enterprise workflows.
