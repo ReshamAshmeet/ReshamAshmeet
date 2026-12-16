@@ -7,6 +7,7 @@
 **3+ Years Experience** | **Ubxty – Unboxing Technology** | **M.Tech CSE (Pursuing)** | **Punjab, India**
 
 [![GitHub](https://img.shields.io/badge/GitHub-ReshamAshmeet-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ReshamAshmeet)
+[![Portfolio Website](https://img.shields.io/badge/Portfolio-Live_Site-0F1E36?style=for-the-badge&logo=githubpages&logoColor=white)](https://reshamashmeet.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Resham_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/resham-singh-3872bb189)
 [![Upwork](https://img.shields.io/badge/Upwork-Freelancer-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~015ef2ad1f20d28768)
 [![Email](https://img.shields.io/badge/Email-reshams204%40gmail.com-1F8A70?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reshams204@gmail.com)
@@ -199,6 +200,7 @@ A mobile application concept intended to connect customers with local service ex
 
 ## 📫 Connect With Me
 
+- **Portfolio Website:** [reshamashmeet.github.io](https://reshamashmeet.github.io)
 - **GitHub:** [github.com/ReshamAshmeet](https://github.com/ReshamAshmeet)
 - **LinkedIn:** [linkedin.com/in/resham-singh-3872bb189](https://www.linkedin.com/in/resham-singh-3872bb189)
 - **Upwork:** [upwork.com/freelancers/~015ef2ad1f20d28768](https://www.upwork.com/freelancers/~015ef2ad1f20d28768)
