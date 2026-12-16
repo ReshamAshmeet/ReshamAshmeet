@@ -22,7 +22,7 @@
 | :--- | :--- |
 | **Core Focus** | SaaS platforms, business applications, e-commerce systems, mobile apps, and API integrations |
 | **Backend** | PHP, Laravel, REST APIs, authentication, multi-tenant workflows, and scheduled jobs |
-| **Frontend** | Laravel Blade, HTML5, CSS3, JavaScript, Alpine.js, jQuery, AJAX, Bootstrap, Vue.js & React.js |
+| **Frontend** | Laravel Blade, HTML5, CSS3, Tailwind CSS, JavaScript, Alpine.js, jQuery, AJAX, Bootstrap, Vue.js & React.js |
 | **Mobile** | Flutter and Dart for cross-platform Android/mobile applications |
 | **Data** | MySQL, relational data modelling, migrations, and query-driven business logic |
 
@@ -64,7 +64,7 @@ I am a **Full Stack Developer** with **3+ years of experience** building **SaaS 
 | Category | Technologies & Capabilities |
 | :--- | :--- |
 | **Backend Development** | PHP, Laravel, REST API development, Laravel Sanctum, middleware, validation, scheduled jobs |
-| **Frontend Development** | HTML5, CSS3, JavaScript, Alpine.js, jQuery, AJAX, Bootstrap, Laravel Blade, Vue.js, React.js |
+| **Frontend Development** | HTML5, CSS3, Tailwind CSS, JavaScript, Alpine.js, jQuery, AJAX, Bootstrap, Laravel Blade, Vue.js, React.js |
 | **Mobile Development** | Flutter, Dart, app navigation, API integration, Firebase Cloud Messaging |
 | **Database** | MySQL, migrations, relationships, query-driven business logic |
 | **Integrations** | Firebase, FCM / Push Notifications, Razorpay, Stripe, PayPal, email & WhatsApp/messaging workflows |
@@ -123,7 +123,31 @@ A gym management and billing SaaS platform helping gym operators manage members,
 
 ---
 
-### 3. UBStore — E-Commerce Web & Mobile App (`Laravel` • `Flutter`)
+### 3. USACorp Inc — Client Portal (B.O.X.) (`Client Portal Only` • `Laravel` • `Tailwind` • `Alpine.js`)
+🔗 **Main Platform:** [https://usacorpinc.com](https://usacorpinc.com/) | **Client Portal:** [https://box.usacorpinc.com](https://box.usacorpinc.com/)
+
+USACORP® Inc. is a nationwide U.S. business formation and corporate compliance filing provider across all 50 states & D.C. (LLC, Corporation, Nonprofit, EIN, Registered Agent, Annual Reports, Good Standing, and legal filings). **My contribution was strictly on the customer-facing Client Portal (Business Online eXchange) — not the admin portal.**
+
+| USACorp Main Platform | Client Portal Dashboard | Client Service Catalog & Orders |
+| :---: | :---: | :---: |
+| <img src="./images/usacorp-main.png" alt="USACorp Inc main public website" width="260" /> | <img src="./images/usacorp-client-dashboard.png" alt="USACorp Client Portal dashboard" width="260" /> | <img src="./images/usacorp-client-services.png" alt="USACorp Client Portal service catalog" width="260" /> |
+
+- **Stack:** `Laravel` · `PHP` · `Tailwind CSS` · `Alpine.js` · `jQuery` · `Select2` · `Flatpickr` · `Vite`
+- **Demonstrates:** Customer-facing LegalTech/compliance portal workflows, multi-step guided order wizards, and state-aware client forms.
+
+<details>
+<summary>View Scope & Contributions (Client Portal Only)</summary>
+
+- Contributed exclusively to the **Client Portal** (not the admin portal), enabling clients to manage entities, filings, and compliance online.
+- Worked on the card-driven Client Dashboard, Compliance Status indicators, *My Entities* directory (50-state filter, search, sorting, grid/list toggle), and *Compliance Tasks* tracking KPIs.
+- Contributed to the searchable 3-tab service catalog and 5-step guided order wizard (*Your Services → Entity Info → Service Details → Order Summary → Payment*) with dynamic state-aware checklists.
+- Worked on the Client Document Vault supporting entity-linked & order-linked uploads across 18 corporate document categories.
+
+</details>
+
+---
+
+### 4. UBStore — E-Commerce Web & Mobile App (`Laravel` • `Flutter`)
 An e-commerce platform featuring a Laravel-based web application and backend alongside a Flutter mobile app, supporting product/category management, cart and checkout flows, and order management.
 
 - **Stack:** `Laravel` · `PHP` · `Flutter` · `Dart` · `MySQL` · `REST APIs`
@@ -131,7 +155,7 @@ An e-commerce platform featuring a Laravel-based web application and backend alo
 
 ---
 
-### 4. Rubrisense — Homeopathy / Wellness Application (`Laravel`)
+### 5. Rubrisense — Homeopathy / Wellness Application (`Laravel`)
 A Laravel-based project in the homeopathy and wellness domain, with attention to tenant-scoped application data and business workflows.
 
 - **Stack:** `Laravel` · `PHP` · `MySQL` · `Tenant Scoping`
@@ -147,7 +171,7 @@ A Laravel-based project in the homeopathy and wellness domain, with attention to
 
 ---
 
-### 5. Skin & Wellness CMS (`Content Management System` • `Laravel`)
+### 6. Skin & Wellness CMS (`Content Management System` • `Laravel`)
 A CMS-oriented project for skin and wellness services, focused on managing structured website content and administrative workflows.
 
 - **Stack:** `Laravel` · `PHP` · `MySQL` · `Blade / Admin Workflows`
@@ -155,7 +179,7 @@ A CMS-oriented project for skin and wellness services, focused on managing struc
 
 ---
 
-### 6. Local Expert — Local Services Marketplace (`Concept / In-Planning` • `Flutter`)
+### 7. Local Expert — Local Services Marketplace (`Concept / In-Planning` • `Flutter`)
 A mobile application concept intended to connect customers with local service experts or technicians. *(Status: Concept & Architecture Planning)*
 
 - **Stack:** `Flutter` · `Dart` · `API-Oriented App Architecture`
