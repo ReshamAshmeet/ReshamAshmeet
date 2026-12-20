@@ -98,8 +98,8 @@ Contributing to the development of a multi-vertical business management SaaS pla
 
 ---
 
-### 2. GymBilling — Gym Management SaaS (`Laravel` • `Flutter`)
-🔗 **Live Project:** [https://gymbilling.in](https://gymbilling.in)
+### 2. GymBilling — Gym Management SaaS (`Laravel` • `Flutter` • `Google Play`)
+🔗 **Live Web:** [https://gymbilling.in](https://gymbilling.in) | 📱 **Google Play App:** [https://play.google.com/store/apps/details?id=in.gymbilling.app](https://play.google.com/store/apps/details?id=in.gymbilling.app)
 
 A gym management and billing SaaS platform helping gym operators manage members, multi-duration plans, automated billing & invoices, QR attendance tracking, expenses, staff roles, and member communications across web and mobile experiences.
 
@@ -117,7 +117,7 @@ A gym management and billing SaaS platform helping gym operators manage members,
 - Member management, flexible membership plans, renewals, billing & UPI/cash invoicing, expense tracking, staff permissions, and QR attendance modules.
 - Payment integration workflows, including Razorpay functionality.
 - WhatsApp, email, push notification, and SMS reminder capabilities.
-- Flutter mobile app features connected to backend APIs.
+- Built and published the **Flutter Android mobile app** (`in.gymbilling.app` on Google Play Store) connected to Laravel REST APIs.
 
 </details>
 
