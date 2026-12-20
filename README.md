@@ -103,9 +103,9 @@ Contributing to the development of a multi-vertical business management SaaS pla
 
 A gym management and billing SaaS platform helping gym operators manage members, multi-duration plans, automated billing & invoices, QR attendance tracking, expenses, staff roles, and member communications across web and mobile experiences.
 
-| Platform & Member App | Core SaaS Modules | Subscription Plans & Billing |
+| Platform & Member App | Google Play Flutter App | Subscription Plans & Billing |
 | :---: | :---: | :---: |
-| <img src="./images/gymbilling-hero.png" alt="GymBilling platform hero and member QR app preview" width="260" /> | <img src="./images/gymbilling-features.png" alt="GymBilling core modules: member management, billing, and plans" width="260" /> | <img src="./images/gymbilling-pricing.png" alt="GymBilling subscription plans and pricing" width="260" /> |
+| <img src="./images/gymbilling-hero.png" alt="GymBilling platform hero and member QR app preview" width="260" /> | <img src="./images/gymbilling-playstore.png" alt="GymBilling Flutter mobile app listing on Google Play Store" width="260" /> | <img src="./images/gymbilling-pricing.png" alt="GymBilling subscription plans and pricing" width="260" /> |
 
 - **Stack:** `Laravel` · `PHP` · `MySQL` · `Bootstrap 5` · `Flutter` · `Dart` · `REST APIs` · `Razorpay` · `Firebase`
 - **Demonstrates:** End-to-end SaaS product development across web, mobile, payments, and operational business logic.
