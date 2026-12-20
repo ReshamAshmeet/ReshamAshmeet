@@ -68,7 +68,7 @@ I am a **Full Stack Developer** with **3+ years of experience** building **SaaS 
 | **Mobile Development** | Flutter, Dart, app navigation, API integration, Firebase Cloud Messaging |
 | **Database** | MySQL, migrations, relationships, query-driven business logic |
 | **Integrations** | Firebase, FCM / Push Notifications, Razorpay, Stripe, PayPal, email & WhatsApp/messaging workflows |
-| **Developer Tools** | Git, GitHub, VS Code, Android Studio, Composer, npm, Postman |
+| **Developer Tools** | Git, GitHub, VS Code, Android Studio, Composer, Vite, npm, Postman, PHPUnit |
 | **AI-Assisted Dev Tools** | Claude, Kiro IDE, Google Antigravity IDE, GitHub Copilot, Cursor AI *(coding support, debugging, refactoring & workflow improvement)* |
 
 ---
@@ -171,11 +171,21 @@ A Laravel-based project in the homeopathy and wellness domain, with attention to
 
 ---
 
-### 6. Skin & Wellness CMS (`Content Management System` • `Laravel`)
-A CMS-oriented project for skin and wellness services, focused on managing structured website content and administrative workflows.
+### 6. Skin & Wellness CMS (`Clinic Website, Booking & Super Admin CMS` • `Laravel 12` • `PHPUnit`)
+A modular **Laravel 12 (PHP 8.2) & MySQL** CMS and client-booking platform featuring dynamic public pages (Home, Services, About, AJAX Load-More Gallery with Lightbox, Contact, Appointment Booking) and a Super Admin panel.
 
-- **Stack:** `Laravel` · `PHP` · `MySQL` · `Blade / Admin Workflows`
-- **Demonstrates:** Content-driven web architecture and admin-side management features.
+- **Stack:** `Laravel 12` · `PHP 8.2` · `MySQL` · `Blade` · `jQuery` · `AJAX` · `Swiper 11` · `Vite` · `PHPUnit`
+- **Demonstrates:** Unified CMS architecture, security & rate-limiting, automated installation tooling, and test-verified backend engineering.
+
+<details>
+<summary>View Scope & Engineering Highlights</summary>
+
+- Unified AJAX CRUD controller (`ContentController`) managing 8 dynamic content modules (`hero-banners`, `banners`, `services`, `testimonials`, `galleries`, `headers`, `footers`, `contact-pages`).
+- Centralized Media Library with pre-delete dependency/usage checking and safe `settings` reference cleanup.
+- Route-aware SEO & Open Graph metadata manager injected via Blade `View::composer`, plus rate-limited contact and appointment queues.
+- Custom Artisan CLI tooling (`project:install`, `project:export-demo-data`) and **26 passing PHPUnit tests (139 assertions)** covering security, architecture, and admin/frontend flows.
+
+</details>
 
 ---
 
