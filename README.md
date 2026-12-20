@@ -172,6 +172,8 @@ A Laravel-based project in the homeopathy and wellness domain, with attention to
 ---
 
 ### 6. Skin & Wellness CMS (`Clinic Website, Booking & Super Admin CMS` • `Laravel 12` • `PHPUnit`)
+🔗 **Live Project:** [https://skinwellness.gymbilling.in](https://skinwellness.gymbilling.in/)
+
 A modular **Laravel 12 (PHP 8.2) & MySQL** CMS and client-booking platform featuring dynamic public pages (Home, Services, About, AJAX Load-More Gallery with Lightbox, Contact, Appointment Booking) and a Super Admin panel.
 
 | Homepage Hero & Navigation | Lookbook & AJAX Gallery | Appointment Booking Flow |
