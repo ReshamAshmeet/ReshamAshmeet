@@ -98,32 +98,53 @@ Contributing to the development of a multi-vertical business management SaaS pla
 
 ---
 
-### 2. GymBilling — Gym Management SaaS (`Laravel` • `Flutter` • `Google Play`)
-🔗 **Live Web:** [https://gymbilling.in](https://gymbilling.in) | 📱 **Google Play App:** [https://play.google.com/store/apps/details?id=in.gymbilling.app](https://play.google.com/store/apps/details?id=in.gymbilling.app)
+### 2. GymBilling — Web SaaS Platform (`Laravel` • `MySQL` • `SaaS`)
+🔗 **Live Web:** [https://gymbilling.in](https://gymbilling.in)
 
-A gym management and billing SaaS platform helping gym operators manage members, multi-duration plans, automated billing & invoices, QR attendance tracking, expenses, staff roles, and member communications across web and mobile experiences.
+A Laravel-based gym management and billing SaaS platform helping gym operators manage members, multi-duration plans, automated billing & invoices, QR attendance tracking, expenses, staff roles, and member communications.
 
-| Platform & Member App | Google Play Flutter App | Subscription Plans & Billing |
+| Platform & Member Overview | Core SaaS Modules | Subscription Plans & Billing |
 | :---: | :---: | :---: |
-| <img src="./images/gymbilling-hero.png" alt="GymBilling platform hero and member QR app preview" width="260" /> | <img src="./images/gymbilling-playstore.png" alt="GymBilling Flutter mobile app listing on Google Play Store" width="260" /> | <img src="./images/gymbilling-pricing.png" alt="GymBilling subscription plans and pricing" width="260" /> |
+| <img src="./images/gymbilling-hero.png" alt="GymBilling platform hero and member QR app preview" width="260" /> | <img src="./images/gymbilling-features.png" alt="GymBilling core modules: member management, billing, and plans" width="260" /> | <img src="./images/gymbilling-pricing.png" alt="GymBilling subscription plans and pricing" width="260" /> |
 
-- **Stack:** `Laravel` · `PHP` · `MySQL` · `Bootstrap 5` · `Flutter` · `Dart` · `REST APIs` · `Razorpay` · `Firebase`
-- **Demonstrates:** End-to-end SaaS product development across web, mobile, payments, and operational business logic.
+- **Stack:** `Laravel` · `PHP` · `MySQL` · `Bootstrap 5` · `REST APIs` · `Razorpay` · `Firebase`
+- **Demonstrates:** End-to-end SaaS web product development, subscription billing, payment integrations, and API backend design.
 
 <details>
 <summary>View Scope & Contributions</summary>
 
 - Laravel-based web application, admin dashboard, Google OAuth authentication, and backend workflows for gym operations.
 - Member management, flexible membership plans, renewals, billing & UPI/cash invoicing, expense tracking, staff permissions, and QR attendance modules.
-- Payment integration workflows, including Razorpay functionality.
-- WhatsApp, email, push notification, and SMS reminder capabilities.
-- Built and published the **Flutter Android mobile app** (`in.gymbilling.app` on Google Play Store) connected to Laravel REST APIs.
+- Payment integration workflows (Razorpay) plus WhatsApp, email, push notification, and SMS reminder capabilities.
 
 </details>
 
 ---
 
-### 3. USACorp Inc — Client Portal (B.O.X.) (`Client Portal Only` • `Laravel` • `Tailwind` • `Alpine.js`)
+### 3. GymBilling Mobile App — Flutter (`Flutter` • `Dart` • `Published on Google Play`)
+📱 **Google Play Store:** [https://play.google.com/store/apps/details?id=in.gymbilling.app](https://play.google.com/store/apps/details?id=in.gymbilling.app)
+
+Published Android companion app built with **Flutter & Dart** for gym owners and fitness centers, delivering real-time member insights, payment collection, attendance punch-in, workout/diet sharing, and WhatsApp/PDF receipt workflows connected to Laravel REST APIs.
+
+| Onboarding & Feature Hub | Owner Dashboard & Insights | Members, Plans & Quick Actions |
+| :---: | :---: | :---: |
+| <img src="./images/gymbilling-app-onboarding.png" alt="GymBilling Flutter app onboarding screen" width="180" /> | <img src="./images/gymbilling-app-dashboard.png" alt="GymBilling Flutter app owner dashboard" width="180" /> | <img src="./images/gymbilling-app-members.png" alt="GymBilling Flutter app members directory and quick actions" width="180" /> |
+
+- **Stack:** `Flutter` · `Dart` · `REST APIs` · `Google Play` · `Firebase FCM` · `Google Sign-In`
+- **Demonstrates:** Production Flutter mobile app engineering, responsive UI/filtering, API sync, and full Google Play Store release (`in.gymbilling.app`).
+
+<details>
+<summary>View Mobile Scope & Features</summary>
+
+- **Dashboard & Summaries:** Total/Active/Expired/Due member KPIs, Today Summary, Expires Today alerts, and monthly insights.
+- **Members Directory:** Search by name/phone/ID with status filter chips (`All Members`, `Active`, `Expiring Soon`, `Expired`).
+- **Quick Operations:** Payment recording, Punch-In attendance, Plan Renewal, Workout & Diet plan sharing, WhatsApp messaging, and PDF receipt sharing.
+
+</details>
+
+---
+
+### 4. USACorp Inc — Client Portal (B.O.X.) (`Client Portal Only` • `Laravel` • `Tailwind` • `Alpine.js`)
 🔗 **Main Platform:** [https://usacorpinc.com](https://usacorpinc.com/) | **Client Portal:** [https://box.usacorpinc.com](https://box.usacorpinc.com/)
 
 USACORP® Inc. is a nationwide U.S. business formation and corporate compliance filing provider across all 50 states & D.C. (LLC, Corporation, Nonprofit, EIN, Registered Agent, Annual Reports, Good Standing, and legal filings). **My contribution was strictly on the customer-facing Client Portal (Business Online eXchange) — not the admin portal.**
@@ -147,7 +168,7 @@ USACORP® Inc. is a nationwide U.S. business formation and corporate compliance 
 
 ---
 
-### 4. UBStore — E-Commerce Web & Mobile App (`Laravel` • `Flutter`)
+### 5. UBStore — E-Commerce Web & Mobile App (`Laravel` • `Flutter`)
 An e-commerce platform featuring a Laravel-based web application and backend alongside a Flutter mobile app, supporting product/category management, cart and checkout flows, and order management.
 
 - **Stack:** `Laravel` · `PHP` · `Flutter` · `Dart` · `MySQL` · `REST APIs`
@@ -155,7 +176,7 @@ An e-commerce platform featuring a Laravel-based web application and backend alo
 
 ---
 
-### 5. Rubrisense — Homeopathy / Wellness Application (`Laravel`)
+### 6. Rubrisense — Homeopathy / Wellness Application (`Laravel`)
 A Laravel-based project in the homeopathy and wellness domain, with attention to tenant-scoped application data and business workflows.
 
 - **Stack:** `Laravel` · `PHP` · `MySQL` · `Tenant Scoping`
@@ -171,7 +192,7 @@ A Laravel-based project in the homeopathy and wellness domain, with attention to
 
 ---
 
-### 6. Skin & Wellness CMS (`Clinic Website, Booking & Super Admin CMS` • `Laravel 12` • `PHPUnit`)
+### 7. Skin & Wellness CMS (`Clinic Website, Booking & Super Admin CMS` • `Laravel 12` • `PHPUnit`)
 🔗 **Live Project:** [https://skinwellness.gymbilling.in](https://skinwellness.gymbilling.in/)
 
 A modular **Laravel 12 (PHP 8.2) & MySQL** CMS and client-booking platform featuring dynamic public pages (Home, Services, About, AJAX Load-More Gallery with Lightbox, Contact, Appointment Booking) and a Super Admin panel.
@@ -195,7 +216,7 @@ A modular **Laravel 12 (PHP 8.2) & MySQL** CMS and client-booking platform featu
 
 ---
 
-### 7. Local Expert — Local Services Marketplace (`Concept / In-Planning` • `Flutter`)
+### 8. Local Expert — Local Services Marketplace (`Concept / In-Planning` • `Flutter`)
 A mobile application concept intended to connect customers with local service experts or technicians. *(Status: Concept & Architecture Planning)*
 
 - **Stack:** `Flutter` · `Dart` · `API-Oriented App Architecture`
