@@ -174,6 +174,10 @@ A Laravel-based project in the homeopathy and wellness domain, with attention to
 ### 6. Skin & Wellness CMS (`Clinic Website, Booking & Super Admin CMS` • `Laravel 12` • `PHPUnit`)
 A modular **Laravel 12 (PHP 8.2) & MySQL** CMS and client-booking platform featuring dynamic public pages (Home, Services, About, AJAX Load-More Gallery with Lightbox, Contact, Appointment Booking) and a Super Admin panel.
 
+| Homepage Hero & Navigation | Lookbook & AJAX Gallery | Appointment Booking Flow |
+| :---: | :---: | :---: |
+| <img src="./images/skinwellness-hero.png" alt="Skin and Wellness homepage hero banner" width="260" /> | <img src="./images/skinwellness-gallery.png" alt="Skin and Wellness lookbook gallery" width="260" /> | <img src="./images/skinwellness-appointment.png" alt="Skin and Wellness appointment booking flow" width="260" /> |
+
 - **Stack:** `Laravel 12` · `PHP 8.2` · `MySQL` · `Blade` · `jQuery` · `AJAX` · `Swiper 11` · `Vite` · `PHPUnit`
 - **Demonstrates:** Unified CMS architecture, security & rate-limiting, automated installation tooling, and test-verified backend engineering.
 
