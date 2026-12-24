@@ -217,6 +217,8 @@ A modular **Laravel 12 (PHP 8.2) & MySQL** CMS and client-booking platform featu
 ---
 
 ### 8. TaskPanzer — Multi-Tenant Project Management & Engineering Operations SaaS (`All-Round Full Stack` • `Git Integrations` • `Laravel 12`)
+🔗 **Live Platform:** [https://taskpanzer.com](https://taskpanzer.com/)
+
 All-round backend and frontend development on **TaskPanzer** (`ub-project-management`), an enterprise multi-tenant SaaS platform (`*.taskpanzer.com`) unifying project delivery, Work Dashboard analytics, GitHub/GitLab/Bitbucket workflows, agency time invoicing, real-time collaboration, encrypted vaults, and AI daily briefs across Laravel web, Vue 3 SPAs, Flutter (`task_panzer`), and browser extensions.
 
 | Public Landing & Overview | Dashboard & AI Daily Brief | Work Dashboard & Analytics |
