@@ -216,7 +216,24 @@ A modular **Laravel 12 (PHP 8.2) & MySQL** CMS and client-booking platform featu
 
 ---
 
-### 8. Local Expert — Local Services Marketplace (`Concept / In-Planning` • `Flutter`)
+### 8. TaskPanzer — Multi-Tenant Project Management & Engineering Operations SaaS (`Laravel 12` • `Vue 3` • `Flutter` • `Redis`)
+Contributing to **TaskPanzer** (`ub-project-management`), an enterprise multi-tenant SaaS platform (`*.taskpanzer.com`) unifying project delivery, Git engineering workflows, agency time invoicing, real-time collaboration, encrypted vaults, and governed AI assistance across Laravel web, Vue 3 SPAs, a companion Flutter app (`task_panzer`), and browser extensions.
+
+- **Stack:** `Laravel 12` · `PHP 8.2` · `MySQL 8` · `Redis` · `Horizon` · `Laravel Reverb` · `Vue 3 / Pinia` · `Tailwind CSS` · `Bootstrap 5` · `Flutter / Dart` · `Sanctum` · `Stripe & Razorpay` · `AWS S3 / R2`
+- **Demonstrates:** Host-isolated single-DB multi-tenancy (`TenantScoped` + UUIDs), queue-driven async pipelines, WebSocket chat, dual billing/dunning, and multi-surface API engineering.
+
+<details>
+<summary>View Platform Architecture & Modules</summary>
+
+- **Delivery & Operations:** Projects, sprints, roadmaps, QA test plans, wikis, task drafts/questions/notes, time logs & Time Invoicing ledger, Team Forms, and geofenced mobile attendance.
+- **Engineering & Real-Time:** GitHub/GitLab/Bitbucket/Jira commit & PR linking, Laravel Reverb WebSocket chat & presence, 6 Horizon/Redis queues, and governed AI workflows (AWS Bedrock / Azure OpenAI) with PII redaction.
+- **Security & Portals:** AES-256-GCM personal/team vaults, write-only Shared 2FA, disposable secret notes, plus Vue 3 SPAs (SuperAdmin, Client Portal, Forum, Chat) and Flutter mobile client.
+
+</details>
+
+---
+
+### 9. Local Expert — Local Services Marketplace (`Concept / In-Planning` • `Flutter`)
 A mobile application concept intended to connect customers with local service experts or technicians. *(Status: Concept & Architecture Planning)*
 
 - **Stack:** `Flutter` · `Dart` · `API-Oriented App Architecture`
