@@ -216,18 +216,22 @@ A modular **Laravel 12 (PHP 8.2) & MySQL** CMS and client-booking platform featu
 
 ---
 
-### 8. TaskPanzer — Multi-Tenant Project Management & Engineering Operations SaaS (`Laravel 12` • `Vue 3` • `Flutter` • `Redis`)
-Contributing to **TaskPanzer** (`ub-project-management`), an enterprise multi-tenant SaaS platform (`*.taskpanzer.com`) unifying project delivery, Git engineering workflows, agency time invoicing, real-time collaboration, encrypted vaults, and governed AI assistance across Laravel web, Vue 3 SPAs, a companion Flutter app (`task_panzer`), and browser extensions.
+### 8. TaskPanzer — Multi-Tenant Project Management & Engineering Operations SaaS (`All-Round Full Stack` • `Git Integrations` • `Laravel 12`)
+All-round backend and frontend development on **TaskPanzer** (`ub-project-management`), an enterprise multi-tenant SaaS platform (`*.taskpanzer.com`) unifying project delivery, Work Dashboard analytics, GitHub/GitLab/Bitbucket workflows, agency time invoicing, real-time collaboration, encrypted vaults, and AI daily briefs across Laravel web, Vue 3 SPAs, Flutter (`task_panzer`), and browser extensions.
 
-- **Stack:** `Laravel 12` · `PHP 8.2` · `MySQL 8` · `Redis` · `Horizon` · `Laravel Reverb` · `Vue 3 / Pinia` · `Tailwind CSS` · `Bootstrap 5` · `Flutter / Dart` · `Sanctum` · `Stripe & Razorpay` · `AWS S3 / R2`
-- **Demonstrates:** Host-isolated single-DB multi-tenancy (`TenantScoped` + UUIDs), queue-driven async pipelines, WebSocket chat, dual billing/dunning, and multi-surface API engineering.
+| Public Landing & Overview | Dashboard & AI Daily Brief | Work Dashboard & Analytics |
+| :---: | :---: | :---: |
+| <img src="./images/taskpanzer-landing.png" alt="TaskPanzer public landing page" width="260" /> | <img src="./images/taskpanzer-dashboard.png" alt="TaskPanzer tenant dashboard and AI Daily Brief" width="260" /> | <img src="./images/taskpanzer-work-dashboard.png" alt="TaskPanzer Work Dashboard productivity analytics" width="260" /> |
+
+- **Stack:** `Laravel 12` · `PHP 8.2` · `MySQL 8` · `Redis` · `Horizon` · `Laravel Reverb` · `Vue 3 / Pinia` · `Tailwind CSS` · `Bootstrap 5` · `Flutter / Dart` · `Sanctum` · `Stripe & Razorpay` · `GitHub / GitLab / Bitbucket APIs`
+- **Demonstrates:** End-to-end Git OAuth & HMAC webhook engineering, all-round Laravel + Vue full-stack delivery, single-DB multi-tenancy (`TenantScoped` + UUIDs), WebSocket chat, and AI-assisted implementation.
 
 <details>
-<summary>View Platform Architecture & Modules</summary>
+<summary>View Scope & Personal Contributions</summary>
 
-- **Delivery & Operations:** Projects, sprints, roadmaps, QA test plans, wikis, task drafts/questions/notes, time logs & Time Invoicing ledger, Team Forms, and geofenced mobile attendance.
-- **Engineering & Real-Time:** GitHub/GitLab/Bitbucket/Jira commit & PR linking, Laravel Reverb WebSocket chat & presence, 6 Horizon/Redis queues, and governed AI workflows (AWS Bedrock / Azure OpenAI) with PII redaction.
-- **Security & Portals:** AES-256-GCM personal/team vaults, write-only Shared 2FA, disposable secret notes, plus Vue 3 SPAs (SuperAdmin, Client Portal, Forum, Chat) and Flutter mobile client.
+- **GitHub / GitLab / Bitbucket Integration Setup (End-to-End):** Implemented the complete multi-provider Git integration workflow (OAuth connections, HMAC-verified webhooks, branch/commit/PR/issue sync, and ticket reference auto-linking like `DOM0042`) using AI-assisted engineering tools.
+- **All-Round Backend & Frontend:** Contributed across Laravel 12 services, Sanctum APIs, MySQL multi-tenant modules, and frontend dashboards/UI (Blade, Bootstrap 5, Vue 3 / Pinia, Tailwind).
+- **Platform Capabilities:** Projects, sprints, roadmaps, QA test plans, wikis, Time Invoicing ledger, Work Dashboard analytics, Laravel Reverb real-time chat, 6 Horizon/Redis queues, dual Stripe/Razorpay billing, encrypted DataVault/Team Vault/Shared 2FA, and governed AI assistants.
 
 </details>
 
