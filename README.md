@@ -75,7 +75,30 @@ I am a **Full Stack Developer** with **3+ years of experience** building **SaaS 
 
 ## 🌟 Featured Project Case Studies
 
-### 1. Eehsaas — Business OS for India (`Current Project` • `Laravel` • `Alpine.js`)
+### 1. ⭐ TaskPanzer — Multi-Tenant Project Management & Engineering Operations SaaS (`Flagship` • `All-Round Full Stack` • `Git Integrations`)
+🔗 **Live Platform:** [https://taskpanzer.com](https://taskpanzer.com/)
+
+All-round backend and frontend development on **TaskPanzer** (`ub-project-management`), an enterprise multi-tenant SaaS platform (`*.taskpanzer.com`) unifying project delivery, Work Dashboard analytics, GitHub/GitLab/Bitbucket workflows, agency time invoicing, real-time collaboration, encrypted vaults, and AI daily briefs across Laravel web, Vue 3 SPAs, Flutter (`task_panzer`), and browser extensions.
+
+| Public Landing & Overview | Dashboard & AI Daily Brief | Work Dashboard & Analytics |
+| :---: | :---: | :---: |
+| <img src="./images/taskpanzer-landing.png" alt="TaskPanzer public landing page" width="260" /> | <img src="./images/taskpanzer-dashboard.png" alt="TaskPanzer tenant dashboard and AI Daily Brief" width="260" /> | <img src="./images/taskpanzer-work-dashboard.png" alt="TaskPanzer Work Dashboard productivity analytics" width="260" /> |
+
+- **Stack:** `Laravel 12` · `PHP 8.2` · `MySQL 8` · `Redis` · `Horizon` · `Laravel Reverb` · `Vue 3 / Pinia` · `Tailwind CSS` · `Bootstrap 5` · `Flutter / Dart` · `Sanctum` · `Stripe & Razorpay` · `GitHub / GitLab / Bitbucket APIs`
+- **Demonstrates:** End-to-end Git OAuth & HMAC webhook engineering, all-round Laravel + Vue full-stack delivery, single-DB multi-tenancy (`TenantScoped` + UUIDs), WebSocket chat, and AI-assisted implementation.
+
+<details>
+<summary>View Scope & Personal Contributions</summary>
+
+- **GitHub / GitLab / Bitbucket Integration Setup (End-to-End):** Implemented the complete multi-provider Git integration workflow (OAuth connections, HMAC-verified webhooks, branch/commit/PR/issue sync, and ticket reference auto-linking like `DOM0042`) using AI-assisted engineering tools.
+- **All-Round Backend & Frontend:** Contributed across Laravel 12 services, Sanctum APIs, MySQL multi-tenant modules, and frontend dashboards/UI (Blade, Bootstrap 5, Vue 3 / Pinia, Tailwind).
+- **Platform Capabilities:** Projects, sprints, roadmaps, QA test plans, wikis, Time Invoicing ledger, Work Dashboard analytics, Laravel Reverb real-time chat, 6 Horizon/Redis queues, dual Stripe/Razorpay billing, encrypted DataVault/Team Vault/Shared 2FA, and governed AI assistants.
+
+</details>
+
+---
+
+### 2. Eehsaas — Business OS for India (`Current Project` • `Laravel` • `Alpine.js`)
 🔗 **Live Preview:** [https://eehsaas.testaccount.boats](https://eehsaas.testaccount.boats/)
 
 Contributing to the development of a multi-vertical business management SaaS platform supporting **Restaurants, PGs, Contractors, Retail Shops, Gyms & Fitness Studios, Salons, Chartered Accountants (CA), and Pharmacies**. Unifies POS & KOT, Udhaar credit collection, batch/FEFO pharmacy stock, GSTR-1 & GSTR-3B registers, bookings, workforce, payments, and operational reporting.
@@ -98,7 +121,7 @@ Contributing to the development of a multi-vertical business management SaaS pla
 
 ---
 
-### 2. GymBilling — Web SaaS Platform (`Laravel` • `MySQL` • `SaaS`)
+### 3. GymBilling — Web SaaS Platform (`Laravel` • `MySQL` • `SaaS`)
 🔗 **Live Web:** [https://gymbilling.in](https://gymbilling.in)
 
 A Laravel-based gym management and billing SaaS platform helping gym operators manage members, multi-duration plans, automated billing & invoices, QR attendance tracking, expenses, staff roles, and member communications.
@@ -121,7 +144,7 @@ A Laravel-based gym management and billing SaaS platform helping gym operators m
 
 ---
 
-### 3. GymBilling Mobile App — Flutter (`Flutter` • `Dart` • `Published on Google Play`)
+### 4. GymBilling Mobile App — Flutter (`Flutter` • `Dart` • `Published on Google Play`)
 📱 **Google Play Store:** [https://play.google.com/store/apps/details?id=in.gymbilling.app](https://play.google.com/store/apps/details?id=in.gymbilling.app)
 
 Published Android companion app built with **Flutter & Dart** for gym owners and fitness centers, delivering real-time member insights, payment collection, attendance punch-in, workout/diet sharing, and WhatsApp/PDF receipt workflows connected to Laravel REST APIs.
@@ -144,7 +167,7 @@ Published Android companion app built with **Flutter & Dart** for gym owners and
 
 ---
 
-### 4. USACorp Inc — Client Portal (B.O.X.) (`Client Portal Only` • `Laravel` • `Tailwind` • `Alpine.js`)
+### 5. USACorp Inc — Client Portal (B.O.X.) (`Client Portal Only` • `Laravel` • `Tailwind` • `Alpine.js`)
 🔗 **Main Platform:** [https://usacorpinc.com](https://usacorpinc.com/) | **Client Portal:** [https://box.usacorpinc.com](https://box.usacorpinc.com/)
 
 USACORP® Inc. is a nationwide U.S. business formation and corporate compliance filing provider across all 50 states & D.C. (LLC, Corporation, Nonprofit, EIN, Registered Agent, Annual Reports, Good Standing, and legal filings). **My contribution was strictly on the customer-facing Client Portal (Business Online eXchange) — not the admin portal.**
@@ -168,7 +191,7 @@ USACORP® Inc. is a nationwide U.S. business formation and corporate compliance 
 
 ---
 
-### 5. UBStore — E-Commerce Web & Mobile App (`Laravel` • `Flutter`)
+### 6. UBStore — E-Commerce Web & Mobile App (`Laravel` • `Flutter`)
 An e-commerce platform featuring a Laravel-based web application and backend alongside a Flutter mobile app, supporting product/category management, cart and checkout flows, and order management.
 
 - **Stack:** `Laravel` · `PHP` · `Flutter` · `Dart` · `MySQL` · `REST APIs`
@@ -176,7 +199,7 @@ An e-commerce platform featuring a Laravel-based web application and backend alo
 
 ---
 
-### 6. Rubrisense — Homeopathy / Wellness Application (`Laravel`)
+### 7. Rubrisense — Homeopathy / Wellness Application (`Laravel`)
 A Laravel-based project in the homeopathy and wellness domain, with attention to tenant-scoped application data and business workflows.
 
 - **Stack:** `Laravel` · `PHP` · `MySQL` · `Tenant Scoping`
@@ -192,7 +215,7 @@ A Laravel-based project in the homeopathy and wellness domain, with attention to
 
 ---
 
-### 7. Skin & Wellness CMS (`Clinic Website, Booking & Super Admin CMS` • `Laravel 12` • `PHPUnit`)
+### 8. Skin & Wellness CMS (`Clinic Website, Booking & Super Admin CMS` • `Laravel 12` • `PHPUnit`)
 🔗 **Live Project:** [https://skinwellness.gymbilling.in](https://skinwellness.gymbilling.in/)
 
 A modular **Laravel 12 (PHP 8.2) & MySQL** CMS and client-booking platform featuring dynamic public pages (Home, Services, About, AJAX Load-More Gallery with Lightbox, Contact, Appointment Booking) and a Super Admin panel.
@@ -211,29 +234,6 @@ A modular **Laravel 12 (PHP 8.2) & MySQL** CMS and client-booking platform featu
 - Centralized Media Library with pre-delete dependency/usage checking and safe `settings` reference cleanup.
 - Route-aware SEO & Open Graph metadata manager injected via Blade `View::composer`, plus rate-limited contact and appointment queues.
 - Custom Artisan CLI tooling (`project:install`, `project:export-demo-data`) and **26 passing PHPUnit tests (139 assertions)** covering security, architecture, and admin/frontend flows.
-
-</details>
-
----
-
-### 8. TaskPanzer — Multi-Tenant Project Management & Engineering Operations SaaS (`All-Round Full Stack` • `Git Integrations` • `Laravel 12`)
-🔗 **Live Platform:** [https://taskpanzer.com](https://taskpanzer.com/)
-
-All-round backend and frontend development on **TaskPanzer** (`ub-project-management`), an enterprise multi-tenant SaaS platform (`*.taskpanzer.com`) unifying project delivery, Work Dashboard analytics, GitHub/GitLab/Bitbucket workflows, agency time invoicing, real-time collaboration, encrypted vaults, and AI daily briefs across Laravel web, Vue 3 SPAs, Flutter (`task_panzer`), and browser extensions.
-
-| Public Landing & Overview | Dashboard & AI Daily Brief | Work Dashboard & Analytics |
-| :---: | :---: | :---: |
-| <img src="./images/taskpanzer-landing.png" alt="TaskPanzer public landing page" width="260" /> | <img src="./images/taskpanzer-dashboard.png" alt="TaskPanzer tenant dashboard and AI Daily Brief" width="260" /> | <img src="./images/taskpanzer-work-dashboard.png" alt="TaskPanzer Work Dashboard productivity analytics" width="260" /> |
-
-- **Stack:** `Laravel 12` · `PHP 8.2` · `MySQL 8` · `Redis` · `Horizon` · `Laravel Reverb` · `Vue 3 / Pinia` · `Tailwind CSS` · `Bootstrap 5` · `Flutter / Dart` · `Sanctum` · `Stripe & Razorpay` · `GitHub / GitLab / Bitbucket APIs`
-- **Demonstrates:** End-to-end Git OAuth & HMAC webhook engineering, all-round Laravel + Vue full-stack delivery, single-DB multi-tenancy (`TenantScoped` + UUIDs), WebSocket chat, and AI-assisted implementation.
-
-<details>
-<summary>View Scope & Personal Contributions</summary>
-
-- **GitHub / GitLab / Bitbucket Integration Setup (End-to-End):** Implemented the complete multi-provider Git integration workflow (OAuth connections, HMAC-verified webhooks, branch/commit/PR/issue sync, and ticket reference auto-linking like `DOM0042`) using AI-assisted engineering tools.
-- **All-Round Backend & Frontend:** Contributed across Laravel 12 services, Sanctum APIs, MySQL multi-tenant modules, and frontend dashboards/UI (Blade, Bootstrap 5, Vue 3 / Pinia, Tailwind).
-- **Platform Capabilities:** Projects, sprints, roadmaps, QA test plans, wikis, Time Invoicing ledger, Work Dashboard analytics, Laravel Reverb real-time chat, 6 Horizon/Redis queues, dual Stripe/Razorpay billing, encrypted DataVault/Team Vault/Shared 2FA, and governed AI assistants.
 
 </details>
 
